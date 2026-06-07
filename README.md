@@ -1,0 +1,1 @@
+# IntelliCart---AI-integrated-E-Commerce-app
